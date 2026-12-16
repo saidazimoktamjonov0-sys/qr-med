@@ -420,3 +420,24 @@ if(ix>=0)start([ix],'single');
 </script>
 </body>
 </html>
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyAO9jYLqV5v3BHo-kH3IjeDapPZsS3KJz8",
+  authDomain: "qr-med-25405.firebaseapp.com",
+  projectId: "qr-med-25405",
+  storageBucket: "qr-med-25405.firebasestorage.app",
+  messagingSenderId: "1026911454490",
+  appId: "1:1026911454490:web:2596f6bafd99c6254198a3",
+  measurementId: "G-BBQRW0WXNP"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
